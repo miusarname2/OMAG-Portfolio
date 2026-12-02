@@ -359,21 +359,6 @@ export function ViewMain() {
             <div className="w-full aspect-[4/3] overflow-hidden bg-gray-100 dark:bg-gray-900 relative">
               <img alt="Unnamed IDE" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/Warning.svg" />
             </div>
-            <div className="p-6 flex flex-col flex-1">
-              <h3 className="text-xl font-bold mb-3">Swift IDE (Unnamed)</h3>
-              <div className="flex flex-wrap gap-2 mb-4">
-                <span className="bg-yellow-50 dark:bg-yellow-900/30 text-yellow-600 dark:text-yellow-400 px-2.5 py-1 rounded-md text-xs font-semibold">Tauri</span>
-                <span className="bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 px-2.5 py-1 rounded-md text-xs font-semibold">React</span>
-                <span className="bg-orange-50 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 px-2.5 py-1 rounded-md text-xs font-semibold">Rust</span>
-              </div>
-              <p className="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-1">{t("swift_ide_desc")}</p>
-              <div className="flex items-center justify-between mt-auto">
-                <span className="inline-flex items-center text-sm font-medium text-gray-400">
-                  <GithubIcon className="w-4 h-4 mr-2" /> {t("private")}
-                </span>
-                <span className="bg-orange-100 dark:bg-orange-900/40 text-orange-700 dark:text-orange-400 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">{t("status_paused")}</span>
-              </div>
-            </div>
           </div>
 
           {/* Project 7: Serviflow */}

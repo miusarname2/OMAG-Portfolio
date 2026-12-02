@@ -59,6 +59,17 @@ export function ProjectsSection() {
       tags: ["JavaScript", "MediaPipe", "Computer Vision", "HTML5 Canvas", "Web Audio API"]
     },
     {
+      id: "ncode",
+      title: "Ncode",
+      image: "/ncode-logo.svg",
+      link: null,
+      github: "https://github.com/miusarname2/Ncode-Editor",
+      descKey: "ncode_desc",
+      statusKey: "status_in_dev",
+      statusClasses: "bg-blue-100 dark:bg-blue-500/20 text-blue-700 dark:text-blue-400",
+      tags: ["Rust", "iced", "SwiftUI", "Desktop"]
+    },
+    {
       id: "url-shorten",
       title: "Url Shorten",
       image: "/url-short.svg",
